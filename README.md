@@ -15,7 +15,7 @@
   <a href="https://github.com/MihirGupta07/wiz-sync/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/github/v/release/MihirGupta07/wiz-sync?label=Download%20for%20Windows&style=for-the-badge"></a>
 </p>
 
-WiZ Sync is a free Windows desktop app that syncs **Philips WiZ smart bulbs to music** in real time. It listens to your PC's audio output directly. You don't need a microphone, the WiZ cloud or an account. It works with Spotify, YouTube, Apple Music, games, DJ software, movies and any other app that plays sound.
+WiZ Sync is a free, open-source Windows desktop app that syncs **Philips WiZ smart bulbs to music** in real time. It listens to your PC's audio output directly. You don't need a microphone, the WiZ cloud or an account. It works with Spotify, YouTube, Apple Music, games, DJ software, movies and any other app that plays sound.
 
 > ⚠️ **Photosensitivity warning:** WiZ Sync produces rapid flashing light. Lower the **Flash** knob or pick a calmer preset if flashing bothers you.
 
@@ -121,6 +121,16 @@ iscc packaging\wiz-sync.iss
 ```
 
 This builds `dist\WiZSync-Setup-<version>.exe`. The WinGet manifests are in [`packaging/winget`](packaging/winget).
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. [Open an issue](https://github.com/MihirGupta07/wiz-sync/issues) first for anything big. For a bug, include your bulb model, and a `--debug` log if you can run from source.
+
+The app is one file, [`wiz_sync.py`](wiz_sync.py). Run `python test_mapping.py` before opening a pull request. GitHub Actions runs it too, and builds the installer.
+
+## License
+
+[MIT](LICENSE)
 
 ---
 
